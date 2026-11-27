@@ -103,6 +103,12 @@
       "name": "Kapalua – Plantation Course",
       "par": 73,
       "holes": 18
+    },
+    {
+      "id": "st-prime",
+      "name": "Golf St-Prime sur le Lac",
+      "par": 71,
+      "holes": 18
     }
   ],
   "games": [
@@ -505,7 +511,33 @@
       ],
       "stats": {},
       "notes": "Scramble (GS Pro)."
+    },
+    {
+      "id": "g20261126",
+      "date": "2026-11-26",
+      "courseId": "st-prime",
+      "holes": 18,
+      "par": 71,
+      "format": "equipe",
+      "teams": [
+        {
+          "players": [
+            "duss",
+            "jay"
+          ],
+          "score": 77
+        },
+        {
+          "players": [
+            "luc",
+            "charles"
+          ],
+          "score": 79
+        }
+      ],
+      "stats": {},
+      "notes": "Scramble (GS Pro)."
     }
   ],
-  "updatedAt": "2026-11-20T03:21:38.000Z"
+  "updatedAt": "2026-11-27T02:32:39.000Z"
 }
