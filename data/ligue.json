@@ -109,6 +109,12 @@
       "name": "Golf St-Prime sur le Lac",
       "par": 71,
       "holes": 18
+    },
+    {
+      "id": "whispering-pines",
+      "name": "Whispering Pines",
+      "par": 72,
+      "holes": 18
     }
   ],
   "games": [
@@ -537,7 +543,33 @@
       ],
       "stats": {},
       "notes": "Scramble (GS Pro)."
+    },
+    {
+      "id": "g20261203",
+      "date": "2026-12-03",
+      "courseId": "whispering-pines",
+      "holes": 18,
+      "par": 72,
+      "format": "equipe",
+      "teams": [
+        {
+          "players": [
+            "jay",
+            "luc"
+          ],
+          "score": 73
+        },
+        {
+          "players": [
+            "charles",
+            "duss"
+          ],
+          "score": 80
+        }
+      ],
+      "stats": {},
+      "notes": "Scramble (GS Pro)."
     }
   ],
-  "updatedAt": "2026-11-27T02:32:39.000Z"
+  "updatedAt": "2026-12-04T02:35:59.000Z"
 }
