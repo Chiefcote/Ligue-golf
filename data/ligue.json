@@ -115,6 +115,12 @@
       "name": "Whispering Pines",
       "par": 72,
       "holes": 18
+    },
+    {
+      "id": "mattaponi",
+      "name": "Mattaponi Springs",
+      "par": 72,
+      "holes": 18
     }
   ],
   "games": [
@@ -569,7 +575,33 @@
       ],
       "stats": {},
       "notes": "Scramble (GS Pro)."
+    },
+    {
+      "id": "g20261208",
+      "date": "2026-12-08",
+      "courseId": "mattaponi",
+      "holes": 8,
+      "par": 32,
+      "format": "equipe",
+      "teams": [
+        {
+          "players": [
+            "jay",
+            "luc"
+          ],
+          "score": 36
+        },
+        {
+          "players": [
+            "charles",
+            "duss"
+          ],
+          "score": 36
+        }
+      ],
+      "stats": {},
+      "notes": "Scramble, 8 trous seulement (GS Pro)."
     }
   ],
-  "updatedAt": "2026-12-04T02:35:59.000Z"
+  "updatedAt": "2026-12-09T01:37:50.000Z"
 }
