@@ -121,6 +121,12 @@
       "name": "Mattaponi Springs",
       "par": 72,
       "holes": 18
+    },
+    {
+      "id": "cabot-links",
+      "name": "Cabot Links",
+      "par": 70,
+      "holes": 18
     }
   ],
   "games": [
@@ -601,7 +607,33 @@
       ],
       "stats": {},
       "notes": "Scramble, 8 trous seulement (GS Pro)."
+    },
+    {
+      "id": "g20261217",
+      "date": "2026-12-17",
+      "courseId": "cabot-links",
+      "holes": 18,
+      "par": 70,
+      "format": "equipe",
+      "teams": [
+        {
+          "players": [
+            "charles",
+            "duss"
+          ],
+          "score": 78
+        },
+        {
+          "players": [
+            "jay",
+            "luc"
+          ],
+          "score": 78
+        }
+      ],
+      "stats": {},
+      "notes": "Scramble (GS Pro)."
     }
   ],
-  "updatedAt": "2026-12-09T01:37:50.000Z"
+  "updatedAt": "2026-12-18T02:37:07.000Z"
 }
